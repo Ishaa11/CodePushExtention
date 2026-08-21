@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DSA Pusher</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- Settings View (hidden by default) -->
+    <div id="settings-view" style="display:none">
+      <h2>⚙️ Settings</h2>
+      <label>GitHub Token
+        <input type="password" id="gh-token" placeholder="ghp_xxxxxxxxxxxx" />
+      </label>
+      <label>Repo (user/repo)
+        <input type="text" id="gh-repo" placeholder="Ishaa11/DSA-Solutions" />
+      </label>
+      <label>Branch
+        <input type="text" id="gh-branch" placeholder="main" />
+      </label>
+      <button id="save-settings">Save</button>
+      <button id="back-btn" class="secondary">Back</button>
+    </div>
+
+    <!-- Main View (hidden by default, shown via JS) -->
+    <div id="main-view" style="display:none"></div>
+      <div class="header">
+        <h2>DSA Pusher</h2>
+        <button id="settings-btn" title="Settings">⚙️</button>
+      </div>
+
+      <label>Problem Name (folder)
+        <input type="text" id="prob-name" placeholder="e.g. two-sum" />
+      </label>
+
+      <label>Problem URL
+        <input type="text" id="prob-url" placeholder="Auto-filled from tab" />
+      </label>
+
+      <label>Difficulty
+        <select id="difficulty">
+          <option value="Easy">Easy</option>
+          <option value="Medium" selected>Medium</option>
+          <option value="Hard">Hard</option>
+        </select>
+      </label>
+
+      <label>Platform
+        <select id="platform">
+          <option value="LeetCode">LeetCode</option>
+          <option value="GeeksForGeeks">GeeksForGeeks</option>
+        </select>
+      </label>
+
+      <label>Problem Description (optional)
+        <textarea id="prob-desc" rows="3" placeholder="Paste problem statement or leave blank"></textarea>
+      </label>
+
+      <div class="divider"></div>
+
+      <label>Solution File Name
+        <input type="text" id="sol-name" placeholder="e.g. brute, optimal, two_pointer" />
+      </label>
+
+      <label>Language
+        <select id="language">
+          <option value="py">Python (.py)</option>
+          <option value="cpp">C++ (.cpp)</option>
+          <option value="java">Java (.java)</option>
+          <option value="js">JavaScript (.js)</option>
+        </select>
+      </label>
+
+      <label>Solution Code
+        <textarea id="sol-code" rows="8" placeholder="Paste your solution here"></textarea>
+      </label>
+
+      <div id="status" class="status" style="display:none"></div>
+
+      <button id="push-btn">🚀 Push to GitHub</button>
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

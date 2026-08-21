@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "DSA Pusher",
+  "version": "1.0",
+  "description": "Push LeetCode/GFG solutions to your GitHub repo",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": [
+    "https://leetcode.com/*",
+    "https://www.geeksforgeeks.org/*",
+    "https://api.github.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*", "https://www.geeksforgeeks.org/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
