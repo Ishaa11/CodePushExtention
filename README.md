@@ -4,6 +4,12 @@ A Chrome extension that automatically pushes your LeetCode and GeeksForGeeks sol
 
 ---
 
+## Preview
+
+![DSA Pusher popup](assets/extension.png)
+
+---
+
 ## What it does
 
 When you solve a problem on LeetCode or GFG, DSA Pusher:
