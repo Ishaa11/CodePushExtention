@@ -72,10 +72,10 @@ feat(two-sum): add optimal solution | Time: 3 ms (98.2%), Space: 17.2 MB (85.1%)
 
 ## Supported platforms
 
-| Platform      | Problem data        | Performance stats   |
-| ------------- | ------------------- | ------------------- |
-| LeetCode      | ✅ via GraphQL API  | ✅ runtime + memory |
-| GeeksForGeeks | ✅ via DOM scraping | ✅ time + space     |
+| Platform      | 
+| ------------- | 
+| LeetCode      |
+| GeeksForGeeks | 
 
 ---
 
